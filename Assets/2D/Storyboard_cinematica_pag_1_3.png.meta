@@ -1,0 +1,403 @@
+fileFormatVersion: 2
+guid: 88c4539669681fa42b5155620fa5adcf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1468034787853961913
+    second: Storyboard_cinematica_pag_1_3_0
+  - first:
+      213: 2652401769486973162
+    second: Storyboard_cinematica_pag_1_3_1
+  - first:
+      213: 8814134973538007935
+    second: Storyboard_cinematica_pag_1_3_2
+  - first:
+      213: 8776567083747783697
+    second: Storyboard_cinematica_pag_1_3_3
+  - first:
+      213: 124265465958769402
+    second: Storyboard_cinematica_pag_1_3_4
+  - first:
+      213: 3637326968035703227
+    second: Storyboard_cinematica_pag_1_3_5
+  - first:
+      213: -2197573428493123290
+    second: Storyboard_cinematica_pag_1_3_6
+  - first:
+      213: -5611866223154422970
+    second: Storyboard_cinematica_pag_1_3_7
+  - first:
+      213: 3816167213294650586
+    second: Storyboard_cinematica_pag_1_3_8
+  - first:
+      213: -6572257871942029710
+    second: Storyboard_cinematica_pag_1_3_9
+  - first:
+      213: 6555612792163212364
+    second: Storyboard_cinematica_pag_1_3_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Storyboard_cinematica_pag_1_3_0
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 1736
+        width: 1083
+        height: 666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7457c00732e70abe0800000000000000
+      internalID: -1468034787853961913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Storyboard_cinematica_pag_1_3_1
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 1736
+        width: 1092
+        height: 666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae873e73b593fc420800000000000000
+      internalID: 2652401769486973162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Storyboard_cinematica_pag_1_3_2
+      rect:
+        serializedVersion: 2
+        x: 2376
+        y: 1739
+        width: 1073
+        height: 663
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b74142f09125a70800000000000000
+      internalID: 8814134973538007935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Storyboard_cinematica_pag_1_3_3
+      rect:
+        serializedVersion: 2
+        x: 2030
+        y: 1656
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1143c2e2341acc970800000000000000
+      internalID: 8776567083747783697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Storyboard_cinematica_pag_1_3_4
+      rect:
+        serializedVersion: 2
+        x: 2064
+        y: 1656
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af2225c68ca79b100800000000000000
+      internalID: 124265465958769402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Storyboard_cinematica_pag_1_3_5
+      rect:
+        serializedVersion: 2
+        x: 2303
+        y: 1635
+        width: 91
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb977b52b916a7230800000000000000
+      internalID: 3637326968035703227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Storyboard_cinematica_pag_1_3_6
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 978
+        width: 1074
+        height: 664
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62184da2c96a081e0800000000000000
+      internalID: -2197573428493123290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Storyboard_cinematica_pag_1_3_7
+      rect:
+        serializedVersion: 2
+        x: 1243
+        y: 971
+        width: 2206
+        height: 673
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64b1ed92765ae12b0800000000000000
+      internalID: -5611866223154422970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Storyboard_cinematica_pag_1_3_8
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 213
+        width: 1073
+        height: 663
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad48bef8cdfb5f430800000000000000
+      internalID: 3816167213294650586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Storyboard_cinematica_pag_1_3_9
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 210
+        width: 1080
+        height: 666
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e61aa6946aac4a0800000000000000
+      internalID: -6572257871942029710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Storyboard_cinematica_pag_1_3_10
+      rect:
+        serializedVersion: 2
+        x: 2376
+        y: 213
+        width: 1073
+        height: 663
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c15e1f9173afa50800000000000000
+      internalID: 6555612792163212364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Storyboard_cinematica_pag_1_3_0: -1468034787853961913
+      Storyboard_cinematica_pag_1_3_1: 2652401769486973162
+      Storyboard_cinematica_pag_1_3_10: 6555612792163212364
+      Storyboard_cinematica_pag_1_3_2: 8814134973538007935
+      Storyboard_cinematica_pag_1_3_3: 8776567083747783697
+      Storyboard_cinematica_pag_1_3_4: 124265465958769402
+      Storyboard_cinematica_pag_1_3_5: 3637326968035703227
+      Storyboard_cinematica_pag_1_3_6: -2197573428493123290
+      Storyboard_cinematica_pag_1_3_7: -5611866223154422970
+      Storyboard_cinematica_pag_1_3_8: 3816167213294650586
+      Storyboard_cinematica_pag_1_3_9: -6572257871942029710
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
