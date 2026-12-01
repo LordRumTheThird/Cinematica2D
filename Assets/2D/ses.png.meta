@@ -610,10 +610,10 @@ TextureImporter:
       name: ses_21
       rect:
         serializedVersion: 2
-        x: 1564
-        y: 1801
-        width: 494
-        height: 372
+        x: 1734
+        y: 1898
+        width: 259
+        height: 253
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -866,6 +866,116 @@ TextureImporter:
       bones: []
       spriteID: d4c6e44c16517484baf6035a6cb2fd0b
       internalID: 7526841820114602200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ses_17
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 256
+        width: 208
+        height: 487
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5591a9d72cc157418a8602c4eed8a83
+      internalID: -6970442306396417642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ses_18
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 292
+        width: 219
+        height: 436
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f70f064bcbe1b184ea7bed09b0f865b3
+      internalID: 1573494216112838186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ses_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 34
+        width: 233
+        height: 250
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77fe9c5860c897441bf06bfb95c24cc7
+      internalID: 8525708889449640729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ses_26
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 33
+        width: 200
+        height: 222
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ac075cf1a178944195fda8d07f8b8ab
+      internalID: -1048172124164517422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ses_27
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 28
+        width: 783
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 925135d2914f9e943834a14f16def80c
+      internalID: -8878763166117501741
       vertices: []
       indices: 
       edges: []
