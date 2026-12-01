@@ -368,10 +368,10 @@ TextureImporter:
       name: ses_7
       rect:
         serializedVersion: 2
-        x: 881
-        y: 2740
-        width: 372
-        height: 402
+        x: 884
+        y: 269
+        width: 387
+        height: 650
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -390,10 +390,10 @@ TextureImporter:
       name: ses_8
       rect:
         serializedVersion: 2
-        x: 1300
-        y: 2751
-        width: 373
-        height: 394
+        x: 1298
+        y: 270
+        width: 385
+        height: 649
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
