@@ -787,9 +787,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 2502
-        y: 830
+        y: 877
         width: 1097
-        height: 741
+        height: 694
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1011,7 +1011,7 @@ TextureImporter:
         width: 1034
         height: 491
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1020,6 +1020,72 @@ TextureImporter:
       bones: []
       spriteID: bde0538fad147004180f8183d96cf6a2
       internalID: -9036637427561535516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ses_32
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 2781
+        width: 577
+        height: 350
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62e5c18c7794d094280f9e47cfdfc99d
+      internalID: 1813468661312804856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ses_38
+      rect:
+        serializedVersion: 2
+        x: 3122
+        y: 392
+        width: 266
+        height: 464
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fe146f53d749204fb451d50305bcdb6
+      internalID: -551822770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ses_39
+      rect:
+        serializedVersion: 2
+        x: 3407
+        y: 391
+        width: 271
+        height: 465
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75a292e70db00754598ef028fe97f26e
+      internalID: 442619149
       vertices: []
       indices: 
       edges: []
@@ -1070,6 +1136,8 @@ TextureImporter:
       ses_35: -6601913311073299085
       ses_36: 6213605771109586026
       ses_37: 171376933889798953
+      ses_38: -551822770
+      ses_39: 442619149
       ses_4: -341025445229960790
       ses_5: -5264619584889235940
       ses_6: -1609605505835809204
